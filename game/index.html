@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Drift Pinball</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #03030f; min-height: 100%; }
+  body { display: flex; align-items: flex-start; justify-content: center; font-family: Arial, sans-serif; }
+  #game-canvas { display: block; width: min(96vw, 640px); height: auto; background: #050514; box-shadow: 0 0 44px rgba(0,229,255,.35); }
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="640" height="960" aria-label="Neon Drift Pinball game table"></canvas>
+<script type="module" src="./src/game-main.js"></script>
+</body>
+</html>
